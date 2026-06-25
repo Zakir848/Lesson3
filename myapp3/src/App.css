@@ -1,0 +1,35 @@
+.checkbox_content{
+  display: flex;
+  gap: 8px;
+}
+
+.inputContent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox_Basecontent{
+  place-items: start;
+  margin-top: 10px;
+}
+
+.register-student{
+  width: 50%;
+  text-align: start;
+  background-color: rgb(255, 180, 5);
+  border-radius: 10px;
+}
+
+.student-card{
+  border: 1px solid black;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 16px;
+}
+.student-card p{
+  font-size: 15px;
+  font-weight: 600;
+}
